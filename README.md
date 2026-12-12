@@ -256,6 +256,8 @@ Thank you for exploring this project! I hope you will find the content valuable 
 [urlscan.io](https://urlscan.io) - service to scan and analyse websites.      
 [urlvoid ](https://www.urlvoid.com) - this service helps you detect potentially malicious websites.   
 [User-Agent Switcher](https://addons.mozilla.org/en-US/firefox/addon/user-agent-string-switcher/) switch and manage user agents     
+[UserSearch](https://usersearch.com/) - username, email and phone research with integrated premium OSINT data; limited free username checks, account required for full access and payment for premium data.
+
 [Vega](https://subgraph.com/vega/) - web security scanner and web security testing platform  
 [ViewDNS](http://viewdns.info) - one source for free DNS related tools and information.      
 [VirusTotal](https://www.virustotal.com/gui/home/upload) - analyze suspicious files and URLs to detect types of malware.     
