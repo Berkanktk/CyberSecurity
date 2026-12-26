@@ -42,7 +42,7 @@ Now let's check our settings.
 
 Start the TOR service and run proxychains firefox. Usually, you are required to put 'proxychains' command before anything in order to force it to transfer data through Tor.
 
-After the firefox has loaded, check if your IP address has changed with any website that provides such information. Also, try running a test on dnsleaktest.com and see if your DNS address changed too.
+After the firefox has loaded, check if your IP address has changed with any website that provides such information. Also, try running a test on dnsleaktest.com and see if your DNS address changed too. A second check such as the [AnonymFlow DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test) is useful: it lists the resolvers your browser really uses, so you can confirm none of them belongs to your ISP.
 
 NOTE: All other web browser windows should be closed before opening firefox through proxychains!
 
